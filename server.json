@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/fda-drug-device-recalls-openfda-mcp",
   "title": "U.S. FDA Drug & Device Recalls, 510(k) & FAERS MCP",
   "description": "Live U.S. FDA drug, device, and food recalls, 510(k) clearances, FAERS events, and drug labels.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://www.mcpstamp.com/free-servers/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/fda-drug-device-recalls-openfda-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
