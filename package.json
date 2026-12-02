@@ -1,0 +1,53 @@
+{
+  "name": "fda-drug-device-recalls-openfda-mcp",
+  "version": "1.0.0",
+  "description": "Live U.S. FDA drug, device, and food recalls, medical device 510(k) clearances, FAERS adverse events, and drug prescribing labels from api.fda.gov. Hosted keyless MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/fda-drug-device-recalls-openfda-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/",
+  "bin": {
+    "fda-drug-device-recalls-openfda-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "start": "node dist/stdio.js",
+    "deploy": "npx wrangler@4 deploy",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "fda",
+    "openfda",
+    "healthcare",
+    "pharma",
+    "recalls",
+    "medical-devices",
+    "cloudflare-workers"
+  ]
+}
