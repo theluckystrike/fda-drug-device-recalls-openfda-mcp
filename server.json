@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theluckystrike/fda-drug-device-recalls-openfda-mcp",
   "title": "U.S. FDA Drug & Device Recalls, 510(k) & FAERS MCP",
-  "description": "Live U.S. FDA drug, device, and food recalls, 510(k) clearances, FAERS adverse events, and drug labels (no API key).",
+  "description": "Live U.S. FDA drug, device, and food recalls, 510(k) clearances, FAERS events, and drug labels.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp",
